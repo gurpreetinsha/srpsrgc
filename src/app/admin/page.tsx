@@ -51,7 +51,7 @@ export default async function AdminDashboardPage() {
             Administration Overview
           </h1>
           <p className="text-xs sm:text-sm text-slate-500">
-            Shri Ram Group of Colleges • Result orchestration, publication, and institutional records
+            Bharat Institute of Technology • Result orchestration, publication, and institutional records
           </p>
         </div>
         <div className="flex items-center gap-2">
