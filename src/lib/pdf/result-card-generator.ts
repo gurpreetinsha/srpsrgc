@@ -28,8 +28,8 @@ export async function generateResultCardPdf(data: PdfResultCardData): Promise<Ui
   const helvetica = await pdfDoc.embedFont(StandardFonts.Helvetica);
   const helveticaBold = await pdfDoc.embedFont(StandardFonts.HelveticaBold);
 
-  const crimsonRed = rgb(0.60, 0.11, 0.11); // #991b1b SRGC Crimson Red
-  const darkCrimson = rgb(0.50, 0.11, 0.11); // #7f1d1d SRGC Dark Red
+  const crimsonRed = rgb(0.60, 0.11, 0.11); // #991b1b BIT Crimson Red
+  const darkCrimson = rgb(0.50, 0.11, 0.11); // #7f1d1d BIT Dark Red
   const slateText = rgb(0.2, 0.25, 0.33);
   const borderGrey = rgb(0.85, 0.88, 0.92);
   const lightBg = rgb(0.98, 0.96, 0.96); // Soft clean background
