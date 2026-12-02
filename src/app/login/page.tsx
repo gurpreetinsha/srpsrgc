@@ -55,7 +55,7 @@ export default function LoginPage() {
             <GraduationCap className="h-6 w-6" />
           </div>
           <h1 className="text-xl font-semibold tracking-tight text-stone-950">
-            Shri Ram Group of Colleges
+            Bharat Institute of Technology
           </h1>
           <p className="mt-1 text-xs text-stone-500">
             Examination and Result Management System
@@ -133,7 +133,7 @@ export default function LoginPage() {
 
         {/* Quiet institutional notice */}
         <p className="mt-4 text-center text-[11px] text-stone-400">
-          Authorized institutional access only • SRGC Examination Division
+          Authorized institutional access only • BIT Examination Division
         </p>
       </div>
     </div>
