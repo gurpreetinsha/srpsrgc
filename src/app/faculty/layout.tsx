@@ -28,11 +28,11 @@ export default async function FacultyLayout({
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-3.5 sm:px-5 md:px-6 py-2.5">
           <div className="flex items-center gap-2.5 min-w-0">
             <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-[#831825] text-white font-semibold text-xs shadow-xs">
-              SR
+              BIT
             </div>
             <div className="min-w-0 truncate">
               <div className="text-xs sm:text-sm font-semibold tracking-tight text-white leading-tight truncate">
-                Shri Ram Group of Colleges
+                Bharat Institute of Technology
               </div>
               <div className="text-[10px] sm:text-[11px] text-stone-400 leading-tight">
                 Faculty Academic Portal
