@@ -31,7 +31,7 @@ export default async function StudentLayout({
             </div>
             <div>
               <div className="text-sm font-semibold tracking-tight text-white leading-tight">
-                Shri Ram Group of Colleges
+                Bharat Institute of Technology
               </div>
               <div className="text-[11px] text-stone-400 leading-tight">
                 Student Examination Portal
