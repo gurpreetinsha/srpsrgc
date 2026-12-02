@@ -51,11 +51,11 @@ export function AdminLayoutShell({ sessionIdentifier, children }: AdminLayoutShe
           </button>
           <div className="flex items-center gap-2 min-w-0">
             <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-[#831825] text-white font-semibold text-xs shadow-xs">
-              SR
+              BIT
             </div>
             <div className="min-w-0 truncate">
               <div className="text-xs font-semibold text-white leading-tight truncate">
-                Shri Ram Group of Colleges
+                Bharat Institute of Technology
               </div>
               <div className="text-[10px] text-stone-400 leading-tight">Admin Console</div>
             </div>
@@ -98,10 +98,10 @@ export function AdminLayoutShell({ sessionIdentifier, children }: AdminLayoutShe
         <div className="flex items-center justify-between border-b border-[#2d161c] p-4">
           <div className="flex items-center gap-2.5">
             <div className="flex h-8 w-8 items-center justify-center rounded-md bg-[#831825] text-white font-semibold text-xs shadow-xs">
-              SR
+              BIT
             </div>
             <div>
-              <div className="text-xs font-semibold text-white">SRGC Portal</div>
+              <div className="text-xs font-semibold text-white">BIT Portal</div>
               <div className="text-[10px] text-stone-400">Administration</div>
             </div>
           </div>
@@ -159,11 +159,11 @@ export function AdminLayoutShell({ sessionIdentifier, children }: AdminLayoutShe
         <div className="border-b border-[#2d161c] p-4">
           <div className="flex items-center gap-2.5">
             <div className="flex h-8 w-8 items-center justify-center rounded-md bg-[#831825] text-white font-semibold text-xs shadow-xs">
-              SR
+              BIT
             </div>
             <div>
               <div className="text-xs font-semibold text-white tracking-tight">
-                Shri Ram Group
+                Bharat Institute
               </div>
               <div className="text-[10px] text-stone-400">
                 Result Management System
