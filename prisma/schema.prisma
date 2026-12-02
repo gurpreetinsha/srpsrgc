@@ -197,8 +197,8 @@ model RateLimitRecord {
 
 model InstitutionSetting {
   id                     String   @id @default(uuid())
-  institutionName        String   @default("Shri Ram Group of Colleges")
-  institutionCode        String   @default("SRGC")
+  institutionName        String   @default("Bharat Institute of Technology")
+  institutionCode        String   @default("BIT")
   tagline                String?
   logoUrl                String?
   address                String?
