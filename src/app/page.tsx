@@ -16,11 +16,11 @@ export default function HomePage() {
         <div className="mx-auto flex max-w-7xl items-center justify-between px-3.5 sm:px-6 py-3">
           <div className="flex items-center gap-3">
             <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#831825] text-amber-300 font-semibold text-sm shadow-xs">
-              SR
+              BIT
             </div>
             <div>
               <div className="text-sm font-semibold tracking-tight text-stone-950 leading-tight">
-                Shri Ram Group of Colleges
+                Bharat Institute of Technology
               </div>
               <div className="text-[11px] text-stone-500 leading-tight">
                 Examination and Result Management System
@@ -58,7 +58,7 @@ export default function HomePage() {
                   Academic Result and Examination Portal
                 </h1>
                 <p className="text-sm sm:text-base text-stone-600 leading-relaxed max-w-xl">
-                  Centralized institutional evaluation, marks moderation, SGPA and CGPA computation, and verifiable grade card issuance for Shri Ram Group of Colleges.
+                  Centralized institutional evaluation, marks moderation, SGPA and CGPA computation, and verifiable grade card issuance for Bharat Institute of Technology.
                 </p>
               </div>
 
@@ -119,7 +119,7 @@ export default function HomePage() {
                   </div>
                   <div>
                     <span className="text-[11px] text-stone-500">College Code</span>
-                    <p className="font-medium text-stone-900 tabular-nums">SRGC-082</p>
+                    <p className="font-medium text-stone-900 tabular-nums">BIT-082</p>
                   </div>
                 </div>
 
@@ -210,7 +210,7 @@ export default function HomePage() {
         <div className="mx-auto flex max-w-7xl flex-col sm:flex-row items-center justify-between gap-2 px-3.5 sm:px-6">
           <div className="flex items-center gap-2">
             <Building2 className="h-4 w-4 text-stone-400" />
-            <span>Shri Ram Group of Colleges • Examination Division</span>
+            <span>Bharat Institute of Technology • Examination Division</span>
           </div>
           <div className="text-stone-400 text-[11px]">
             Authorized institutional access only
