@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "SRGC Result Management System",
-  description: "Official Examination and Result Management System for Shri Ram Group of Colleges",
+  title: "BIT Result Management System",
+  description: "Official Examination and Result Management System for Bharat Institute of Technology",
 };
 
 export default function RootLayout({
