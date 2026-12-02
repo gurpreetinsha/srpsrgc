@@ -18,10 +18,9 @@ export class InstitutionService {
 
     return await prisma.institutionSetting.create({
       data: {
-        institutionName: "Shri Ram Group of Colleges",
-        institutionCode: "SRGC",
+        institutionName: "Bharat Institute of Technology",
+        institutionCode: "BIT",
         tagline: "Excellence in Technical & Professional Education",
-        address: "Parikshitgarh Road, Muzaffarnagar, Uttar Pradesh",
         currentAcademicSession: "2025-2026",
         allowStudentRankView: false,
       },
