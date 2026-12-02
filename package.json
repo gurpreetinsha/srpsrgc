@@ -2,7 +2,7 @@
   "name": "srpsrgc",
   "version": "1.0.0",
   "private": true,
-  "description": "SRGC Student Result Management System",
+  "description": "BIT Student Result Management System",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
