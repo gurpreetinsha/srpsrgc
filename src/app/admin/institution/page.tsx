@@ -24,13 +24,9 @@ export default function InstitutionSettingsPage() {
   const [success, setSuccess] = useState<string | null>(null);
 
   const [form, setForm] = useState<InstitutionSettingsData>({
-    institutionName: "Shri Ram Group of Colleges",
-    institutionCode: "SRGC",
+    institutionName: "Bharat Institute of Technology",
+    institutionCode: "BIT",
     tagline: "Excellence in Technical & Professional Education",
-    address: "Parikshitgarh Road, Muzaffarnagar, Uttar Pradesh",
-    contactEmail: "admin@srgc.edu.in",
-    contactPhone: "+91-131-2661000",
-    websiteUrl: "https://www.srgc.edu.in",
     currentAcademicSession: "2025-2026",
     allowStudentRankView: false,
     defaultPassingPercentage: 40,
@@ -47,8 +43,8 @@ export default function InstitutionSettingsPage() {
           throw new Error(data.error || "Failed to load institution settings");
         }
         setForm({
-          institutionName: data.institutionName || "Shri Ram Group of Colleges",
-          institutionCode: data.institutionCode || "SRGC",
+          institutionName: data.institutionName || "Bharat Institute of Technology",
+          institutionCode: data.institutionCode || "BIT",
           tagline: data.tagline || "",
           address: data.address || "",
           contactEmail: data.contactEmail || "",
@@ -109,7 +105,7 @@ export default function InstitutionSettingsPage() {
           Institution Settings and Configuration
         </h1>
         <p className="text-xs sm:text-sm text-slate-500">
-          Configure Shri Ram Group of Colleges branding, current academic session, and student rank visibility policies.
+          Configure Bharat Institute of Technology branding, current academic session, and student rank visibility policies.
         </p>
       </div>
 
