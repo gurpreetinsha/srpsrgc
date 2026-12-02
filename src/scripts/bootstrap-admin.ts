@@ -125,7 +125,7 @@ export async function bootstrapFirstAdmin(args: BootstrapArgs): Promise<void> {
   });
 
   console.log("==================================================================");
-  console.log("SRGC Result Management System — Initial Administrator Bootstrapped");
+  console.log("BIT Result Management System — Initial Administrator Bootstrapped");
   console.log("==================================================================");
   console.log(`Administrator ID    : ${adminUser.id}`);
   console.log(`Login Identifier    : ${adminUser.identifier}`);
